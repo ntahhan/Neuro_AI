@@ -1,0 +1,7 @@
+torch --extra-index-url https://download.pytorch.org/whl/cpu 
+numpy
+nibabel
+scipy
+matplotlib
+pillow
+streamlit
