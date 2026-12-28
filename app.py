@@ -50,6 +50,7 @@ def run_on_uploaded_file(uploaded_file, min_vent_clearance, prob_thresh):
 
 
 st.title("🧠 Neuro_AI v1.0 — AI Brain Tumor Segmentation & Surgical Trajectory Planner")
+st.caption("Engineered by Eng. Nour Tahhan")
 st.markdown(
     "Upload a **4D Multi-Modal Brain MRI** (`FLAIR, T1w, T1gd, T2w` in `.nii` or `.nii.gz`) "
     "— or test immediately on the built-in unseen patient scan. "
